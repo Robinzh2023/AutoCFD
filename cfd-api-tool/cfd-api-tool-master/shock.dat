@@ -1,0 +1,12 @@
+u1: 1.83288
+u2: 0.475191
+inflow rho: 1.4
+inflow u: 1.35769
+inflow p: 1
+inner rho: 0.362963
+inner u: 0
+inner p: 0.0967742
+Ma1= 3
+Ma2= 0.475191
+rho2/rho1= 3.85714
+p2/p1= 10.3333

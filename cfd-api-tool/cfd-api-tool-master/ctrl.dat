@@ -1,0 +1,16 @@
+Xmin=0.0
+Ymin=0.0
+Xmax=1.5
+Ymax=1.2
+!x方向节点数目
+Xnum=150
+!y方向节点数目
+Ynum=120
+!流场初始化方式，=1静止流场, =0来流
+initField = 1
+!CFL数?
+CFL=0.8
+!流场输出间隔步数
+step_echo=50
+!点云文件名
+geometryFileName=pointcloud.dat
